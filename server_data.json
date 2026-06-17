@@ -1,0 +1,1120 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@fashionhub.com",
+      "password": "admin123",
+      "role": "admin",
+      "phone": "9876543210",
+      "address": "123 Fashion Street, Mumbai, MH 400001"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "password": "password123",
+      "role": "user",
+      "phone": "9876543211",
+      "address": "456 Style Avenue, Delhi, DL 110001"
+    },
+    {
+      "id": 3,
+      "name": "Priya Patel",
+      "email": "priya@example.com",
+      "password": "password123",
+      "role": "user",
+      "phone": "9876543212",
+      "address": "789 Trend Road, Bangalore, KA 560001"
+    },
+    {
+      "name": "mani",
+      "email": "mani@gmail.com",
+      "password": "Mani@123",
+      "role": "user",
+      "id": 4
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "productName": "Classic Oxford Shirt",
+      "productPrice": 2499,
+      "originalPrice": 3999,
+      "productImageUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "shirts",
+      "brand": "Fashion Hub Originals",
+      "description": "Premium cotton Oxford shirt with a classic fit. Perfect for both formal and casual occasions. Features a button-down collar and chest pocket.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "rating": 4.5,
+      "reviewCount": 128,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 2,
+      "productName": "Slim Fit Denim Jeans",
+      "productPrice": 1899,
+      "originalPrice": 2999,
+      "productImageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "jeans",
+      "brand": "Urban Edge",
+      "description": "Comfortable slim fit denim jeans with stretch fabric. Dark wash finish with subtle whiskering details.",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Dark Blue",
+        "Black",
+        "Light Blue"
+      ],
+      "rating": 4.3,
+      "reviewCount": 256,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 3,
+      "productName": "Premium Leather Jacket",
+      "productPrice": 7999,
+      "originalPrice": 12999,
+      "productImageUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "jackets",
+      "brand": "Royal Leather Co.",
+      "description": "Genuine leather jacket with a modern biker style. Quilted lining for warmth. Features multiple zip pockets.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "rating": 4.7,
+      "reviewCount": 89,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 4,
+      "productName": "Casual Crew Neck T-Shirt",
+      "productPrice": 799,
+      "originalPrice": 1299,
+      "productImageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "tshirts",
+      "brand": "Street Style",
+      "description": "Soft cotton crew neck t-shirt with a relaxed fit. Available in multiple vibrant colors. Perfect for everyday wear.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Navy",
+        "Red",
+        "Green"
+      ],
+      "rating": 4.2,
+      "reviewCount": 412,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 5,
+      "productName": "Formal Chino Trousers",
+      "productPrice": 1699,
+      "originalPrice": 2499,
+      "productImageUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "trousers",
+      "brand": "Fashion Hub Originals",
+      "description": "Tailored chino trousers in premium cotton twill. Slim fit with a flat front design. Great for office or smart-casual looks.",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Khaki",
+        "Navy",
+        "Olive",
+        "Black"
+      ],
+      "rating": 4.4,
+      "reviewCount": 167,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 6,
+      "productName": "Printed Polo T-Shirt",
+      "productPrice": 1199,
+      "originalPrice": 1799,
+      "productImageUrl": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "tshirts",
+      "brand": "Urban Edge",
+      "description": "Stylish polo t-shirt with geometric print. Piqué cotton fabric with ribbed collar and cuffs.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Navy",
+        "Maroon"
+      ],
+      "rating": 4.1,
+      "reviewCount": 93,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 7,
+      "productName": "Linen Summer Shirt",
+      "productPrice": 1999,
+      "originalPrice": 2999,
+      "productImageUrl": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "shirts",
+      "brand": "Coastal Living",
+      "description": "Breathable linen shirt perfect for summer. Relaxed fit with a spread collar. Lightweight and comfortable.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Sky Blue",
+        "Beige"
+      ],
+      "rating": 4.6,
+      "reviewCount": 74,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 8,
+      "productName": "Bomber Jacket",
+      "productPrice": 3499,
+      "originalPrice": 5499,
+      "productImageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "jackets",
+      "brand": "Street Style",
+      "description": "Classic bomber jacket with ribbed cuffs and hem. Lightweight polyester shell with satin lining.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Olive",
+        "Navy"
+      ],
+      "rating": 4.3,
+      "reviewCount": 156,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 9,
+      "productName": "Floral Maxi Dress",
+      "productPrice": 2799,
+      "originalPrice": 4499,
+      "productImageUrl": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "dresses",
+      "brand": "Elegance",
+      "description": "Stunning floral print maxi dress with a flowing silhouette. V-neckline with adjustable tie waist. Perfect for summer outings.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blue Floral",
+        "Red Floral",
+        "Black Floral"
+      ],
+      "rating": 4.6,
+      "reviewCount": 203,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 10,
+      "productName": "Silk Blouse Top",
+      "productPrice": 1899,
+      "originalPrice": 2999,
+      "productImageUrl": "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "tops",
+      "brand": "Chic Studio",
+      "description": "Luxurious silk blouse with a relaxed fit. Features delicate button-front closure and rolled sleeves.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Ivory",
+        "Blush",
+        "Emerald"
+      ],
+      "rating": 4.4,
+      "reviewCount": 87,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 11,
+      "productName": "A-Line Midi Skirt",
+      "productPrice": 1499,
+      "originalPrice": 2299,
+      "productImageUrl": "https://images.unsplash.com/photo-1583496661160-fb5886a0uj9a?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "skirts",
+      "brand": "Elegance",
+      "description": "Elegant A-line midi skirt in premium fabric. Features a high waist with concealed side zip. Versatile styling options.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Burgundy",
+        "Camel"
+      ],
+      "rating": 4.3,
+      "reviewCount": 145,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 12,
+      "productName": "Banarasi Silk Saree",
+      "productPrice": 5999,
+      "originalPrice": 8999,
+      "productImageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "sarees",
+      "brand": "Heritage Weaves",
+      "description": "Exquisite Banarasi silk saree with intricate gold zari work. Comes with a matching blouse piece. Perfect for festive occasions.",
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Red",
+        "Royal Blue",
+        "Green",
+        "Purple"
+      ],
+      "rating": 4.8,
+      "reviewCount": 312,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 13,
+      "productName": "Embroidered Anarkali Kurti",
+      "productPrice": 2299,
+      "originalPrice": 3499,
+      "productImageUrl": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "kurtis",
+      "brand": "Ethnic Vogue",
+      "description": "Beautiful Anarkali style kurti with delicate thread embroidery. Flared silhouette with three-quarter sleeves.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Teal",
+        "Maroon",
+        "Mustard"
+      ],
+      "rating": 4.5,
+      "reviewCount": 178,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 14,
+      "productName": "Wrap Around Dress",
+      "productPrice": 2199,
+      "originalPrice": 3299,
+      "productImageUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "dresses",
+      "brand": "Chic Studio",
+      "description": "Flattering wrap-around dress in georgette fabric. Features a V-neck and flutter sleeves. Tie-waist for adjustable fit.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Wine",
+        "Teal",
+        "Black"
+      ],
+      "rating": 4.4,
+      "reviewCount": 99,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 15,
+      "productName": "Crop Top with Ruffle",
+      "productPrice": 999,
+      "originalPrice": 1599,
+      "productImageUrl": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "tops",
+      "brand": "Street Style",
+      "description": "Trendy crop top with ruffled hem and puff sleeves. Made from soft cotton blend. Perfect for a fun casual look.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "Yellow",
+        "Pink",
+        "Lavender"
+      ],
+      "rating": 4.1,
+      "reviewCount": 67,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 16,
+      "productName": "Palazzo Pants",
+      "productPrice": 1299,
+      "originalPrice": 1999,
+      "productImageUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "trousers",
+      "brand": "Elegance",
+      "description": "Flowing palazzo pants in lightweight fabric. High-waist design with pleated front. Incredibly comfortable and stylish.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Olive",
+        "Rust"
+      ],
+      "rating": 4.2,
+      "reviewCount": 134,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 17,
+      "productName": "Kids Cartoon Print T-Shirt",
+      "productPrice": 599,
+      "originalPrice": 899,
+      "productImageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "tshirts",
+      "brand": "Little Stars",
+      "description": "Fun cartoon print t-shirt for kids. Soft 100% cotton fabric. Ribbed crew neck for comfortable fit.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "Green"
+      ],
+      "rating": 4.5,
+      "reviewCount": 267,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 18,
+      "productName": "Kids Party Dress",
+      "productPrice": 1499,
+      "originalPrice": 2499,
+      "productImageUrl": "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "dresses",
+      "brand": "Tiny Fashion",
+      "description": "Adorable party dress with tulle skirt and sequin bodice. Perfect for birthdays and special occasions.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "White",
+        "Lavender"
+      ],
+      "rating": 4.7,
+      "reviewCount": 189,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 19,
+      "productName": "Kids Denim Shorts",
+      "productPrice": 699,
+      "originalPrice": 999,
+      "productImageUrl": "https://images.unsplash.com/photo-1543087903-1bf29d7047ea?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "shorts",
+      "brand": "Little Stars",
+      "description": "Comfortable denim shorts with elastic waistband. Durable fabric with fun wash effect. Perfect for active play.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "Blue",
+        "Light Blue"
+      ],
+      "rating": 4.3,
+      "reviewCount": 145,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 20,
+      "productName": "Kids Tracksuit Set",
+      "productPrice": 1299,
+      "originalPrice": 1999,
+      "productImageUrl": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "sets",
+      "brand": "Tiny Fashion",
+      "description": "Cozy tracksuit set with hoodie and joggers. Fleece-lined for warmth. Features fun printed design.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "Grey",
+        "Navy",
+        "Red"
+      ],
+      "rating": 4.4,
+      "reviewCount": 98,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 21,
+      "productName": "Kids Raincoat Jacket",
+      "productPrice": 899,
+      "originalPrice": 1499,
+      "productImageUrl": "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "jackets",
+      "brand": "Little Stars",
+      "description": "Waterproof raincoat with fun patterns. Lightweight with hood and snap-button closure. Keeps kids dry and stylish.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Pink"
+      ],
+      "rating": 4.2,
+      "reviewCount": 76,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 22,
+      "productName": "Kids Ethnic Kurta Set",
+      "productPrice": 1199,
+      "originalPrice": 1899,
+      "productImageUrl": "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "sets",
+      "brand": "Tiny Fashion",
+      "description": "Traditional kurta and pajama set for boys. Embroidered neckline with comfortable cotton fabric.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "White",
+        "Cream",
+        "Light Blue"
+      ],
+      "rating": 4.6,
+      "reviewCount": 112,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 23,
+      "productName": "Classic White Sneakers",
+      "productPrice": 3499,
+      "originalPrice": 4999,
+      "productImageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "sneakers",
+      "brand": "StepUp",
+      "description": "Minimalist white sneakers with premium leather upper. Cushioned insole for all-day comfort. Versatile and timeless design.",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "White",
+        "White/Navy",
+        "White/Red"
+      ],
+      "rating": 4.6,
+      "reviewCount": 345,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 24,
+      "productName": "Oxford Formal Shoes",
+      "productPrice": 4999,
+      "originalPrice": 6999,
+      "productImageUrl": "https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "formal",
+      "brand": "Royal Leather Co.",
+      "description": "Handcrafted genuine leather Oxford shoes. Blake-stitched construction. Burnished cap toe with leather sole.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "Black",
+        "Tan",
+        "Burgundy"
+      ],
+      "rating": 4.7,
+      "reviewCount": 187,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 25,
+      "productName": "Stiletto Heels",
+      "productPrice": 2999,
+      "originalPrice": 4499,
+      "productImageUrl": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "heels",
+      "brand": "Elegance",
+      "description": "Elegant stiletto heels with pointed toe. Patent leather finish. 4-inch heel height. Perfect for parties and events.",
+      "sizes": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colors": [
+        "Black",
+        "Red",
+        "Nude"
+      ],
+      "rating": 4.3,
+      "reviewCount": 129,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 26,
+      "productName": "Running Sports Shoes",
+      "productPrice": 2799,
+      "originalPrice": 3999,
+      "productImageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "sports",
+      "brand": "StepUp",
+      "description": "High-performance running shoes with breathable mesh upper. Responsive cushioning technology. Lightweight and flexible.",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "Black/Red",
+        "Blue/White",
+        "Grey/Neon"
+      ],
+      "rating": 4.5,
+      "reviewCount": 278,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 27,
+      "productName": "Casual Loafers",
+      "productPrice": 1999,
+      "originalPrice": 2999,
+      "productImageUrl": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "casual",
+      "brand": "Coastal Living",
+      "description": "Suede casual loafers with moccasin stitching. Flexible rubber sole. Slip-on convenience with a polished look.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "Tan",
+        "Navy",
+        "Grey"
+      ],
+      "rating": 4.2,
+      "reviewCount": 95,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 28,
+      "productName": "Chronograph Watch",
+      "productPrice": 6999,
+      "originalPrice": 9999,
+      "productImageUrl": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "watches",
+      "brand": "TimeKeeper",
+      "description": "Stainless steel chronograph watch with sapphire crystal glass. Water-resistant up to 100m. Japanese quartz movement.",
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Silver",
+        "Gold",
+        "Rose Gold",
+        "Black"
+      ],
+      "rating": 4.8,
+      "reviewCount": 256,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 29,
+      "productName": "Leather Tote Bag",
+      "productPrice": 3999,
+      "originalPrice": 5999,
+      "productImageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "bags",
+      "brand": "Royal Leather Co.",
+      "description": "Spacious leather tote bag with multiple compartments. Zip-top closure with inner pockets. Suitable for work and travel.",
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Brown",
+        "Black",
+        "Tan"
+      ],
+      "rating": 4.5,
+      "reviewCount": 178,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 30,
+      "productName": "Aviator Sunglasses",
+      "productPrice": 1999,
+      "originalPrice": 2999,
+      "productImageUrl": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "sunglasses",
+      "brand": "ShadesMaster",
+      "description": "Classic aviator sunglasses with UV400 protection. Metal frame with polarized lenses. Comes with a premium carry case.",
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Gold/Green",
+        "Silver/Blue",
+        "Black/Grey"
+      ],
+      "rating": 4.4,
+      "reviewCount": 203,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 31,
+      "productName": "Genuine Leather Belt",
+      "productPrice": 1299,
+      "originalPrice": 1999,
+      "productImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "belts",
+      "brand": "Royal Leather Co.",
+      "description": "Premium genuine leather belt with brushed metal buckle. Reversible design with black and brown sides. Adjustable fit.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black/Brown"
+      ],
+      "rating": 4.3,
+      "reviewCount": 134,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 32,
+      "productName": "Canvas Backpack",
+      "productPrice": 1799,
+      "originalPrice": 2499,
+      "productImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "bags",
+      "brand": "Street Style",
+      "description": "Durable canvas backpack with laptop compartment. Multiple pockets for organized storage. Padded straps for comfort.",
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Olive",
+        "Grey",
+        "Black",
+        "Navy"
+      ],
+      "rating": 4.2,
+      "reviewCount": 89,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Men",
+      "slug": "men",
+      "image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&h=400&fit=crop",
+      "description": "Explore our premium collection of men's fashion",
+      "productCount": 8
+    },
+    {
+      "id": 2,
+      "name": "Women",
+      "slug": "women",
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=400&fit=crop",
+      "description": "Discover elegant and trendy women's fashion",
+      "productCount": 8
+    },
+    {
+      "id": 3,
+      "name": "Kids",
+      "slug": "kids",
+      "image": "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=600&h=400&fit=crop",
+      "description": "Adorable fashion for your little ones",
+      "productCount": 6
+    },
+    {
+      "id": 4,
+      "name": "Shoes",
+      "slug": "shoes",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&h=400&fit=crop",
+      "description": "Step up your shoe game with our collection",
+      "productCount": 5
+    },
+    {
+      "id": 5,
+      "name": "Accessories",
+      "slug": "accessories",
+      "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&h=400&fit=crop",
+      "description": "Complete your look with our accessories",
+      "productCount": 5
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "title": "Summer Collection 2026",
+      "subtitle": "Up to 50% Off on New Arrivals",
+      "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1400&h=600&fit=crop",
+      "buttonText": "Shop Now",
+      "buttonLink": "/products",
+      "type": "hero"
+    },
+    {
+      "id": 2,
+      "title": "Trending Styles",
+      "subtitle": "Discover What's Hot This Season",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1400&h=600&fit=crop",
+      "buttonText": "Explore",
+      "buttonLink": "/products",
+      "type": "hero"
+    },
+    {
+      "id": 3,
+      "title": "Premium Collection",
+      "subtitle": "Luxury Fashion at Affordable Prices",
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=1400&h=600&fit=crop",
+      "buttonText": "View Collection",
+      "buttonLink": "/products",
+      "type": "hero"
+    },
+    {
+      "id": 4,
+      "title": "Flat 30% Off on Men's Fashion",
+      "subtitle": "Use code: MEN30",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&h=300&fit=crop",
+      "buttonText": "Shop Men",
+      "buttonLink": "/men",
+      "type": "promo"
+    },
+    {
+      "id": 5,
+      "title": "Buy 2 Get 1 Free on Women's Wear",
+      "subtitle": "Limited Time Offer",
+      "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&h=300&fit=crop",
+      "buttonText": "Shop Women",
+      "buttonLink": "/women",
+      "type": "promo"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "items": [
+        {
+          "productId": 1,
+          "productName": "Classic Oxford Shirt",
+          "productPrice": 2499,
+          "quantity": 1,
+          "size": "M",
+          "color": "White"
+        }
+      ],
+      "totalAmount": 2949,
+      "tax": 450,
+      "shippingAddress": {
+        "fullName": "Rahul Sharma",
+        "address": "456 Style Avenue",
+        "city": "Delhi",
+        "state": "DL",
+        "pincode": "110001",
+        "phone": "9876543211"
+      },
+      "status": "delivered",
+      "paymentMethod": "cod",
+      "orderDate": "2026-06-10T10:30:00Z",
+      "deliveryDate": "2026-06-15T14:00:00Z"
+    },
+    {
+      "userId": 4,
+      "items": [
+        {
+          "productId": 3,
+          "productName": "Premium Leather Jacket",
+          "productPrice": 7999,
+          "quantity": 1,
+          "size": "S",
+          "color": "Black"
+        }
+      ],
+      "totalAmount": 9439,
+      "tax": 1440,
+      "shippingAddress": {
+        "fullName": "mani",
+        "address": "Hyderabad",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "500062",
+        "phone": "9287802765"
+      },
+      "paymentMethod": "upi",
+      "orderDate": "2026-06-17T10:53:30.769Z",
+      "status": "pending",
+      "id": 2
+    },
+    {
+      "userId": 4,
+      "items": [
+        {
+          "productId": 31,
+          "productName": "Genuine Leather Belt",
+          "productPrice": 1299,
+          "quantity": 1,
+          "size": "S",
+          "color": "Black/Brown"
+        }
+      ],
+      "totalAmount": 1632,
+      "tax": 234,
+      "shippingAddress": {
+        "fullName": "mani",
+        "address": "Hyd",
+        "city": "Hyd",
+        "state": "Telangana",
+        "pincode": "500062",
+        "phone": "9876428657"
+      },
+      "paymentMethod": "cod",
+      "orderDate": "2026-06-17T10:54:10.935Z",
+      "status": "pending",
+      "id": 3
+    }
+  ]
+}
