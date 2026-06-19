@@ -1,6 +1,44 @@
 
+
+
 {
-  "products": [
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@fashionhub.com",
+      "password": "admin123",
+      "role": "admin",
+      "phone": "9876543210",
+      "address": "123 Fashion Street, Mumbai, MH 400001"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "password": "password123",
+      "role": "user",
+      "phone": "9876543211",
+      "address": "456 Style Avenue, Delhi, DL 110001"
+    },
+    {
+      "id": 3,
+      "name": "Priya Patel",
+      "email": "priya@example.com",
+      "password": "password123",
+      "role": "user",
+      "phone": "9876543212",
+      "address": "789 Trend Road, Bangalore, KA 560001"
+    },
+    {
+      "name": "mani",
+      "email": "mani@gmail.com",
+      "password": "Mani@123",
+      "role": "user",
+      "id": 4
+    }
+  ],
+    "products": [
     {
       "id": 1,
       "productName": "Casual Jean 1",
@@ -2231,6 +2269,179 @@
       "isFeatured": true,
       "isTrending": true,
       "isNewArrival": false
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Men",
+      "slug": "men",
+      "image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&h=400&fit=crop",
+      "description": "Explore our premium collection of men's fashion",
+      "productCount": 8
+    },
+    {
+      "id": 2,
+      "name": "Women",
+      "slug": "women",
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=400&fit=crop",
+      "description": "Discover elegant and trendy women's fashion",
+      "productCount": 8
+    },
+    {
+      "id": 3,
+      "name": "Kids",
+      "slug": "kids",
+      "image": "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=600&h=400&fit=crop",
+      "description": "Adorable fashion for your little ones",
+      "productCount": 6
+    },
+    {
+      "id": 4,
+      "name": "Shoes",
+      "slug": "shoes",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&h=400&fit=crop",
+      "description": "Step up your shoe game with our collection",
+      "productCount": 5
+    },
+    {
+      "id": 5,
+      "name": "Accessories",
+      "slug": "accessories",
+      "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&h=400&fit=crop",
+      "description": "Complete your look with our accessories",
+      "productCount": 5
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "title": "Summer Collection 2026",
+      "subtitle": "Up to 50% Off on New Arrivals",
+      "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1400&h=600&fit=crop",
+      "buttonText": "Shop Now",
+      "buttonLink": "/products",
+      "type": "hero"
+    },
+    {
+      "id": 2,
+      "title": "Trending Styles",
+      "subtitle": "Discover What's Hot This Season",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1400&h=600&fit=crop",
+      "buttonText": "Explore",
+      "buttonLink": "/products",
+      "type": "hero"
+    },
+    {
+      "id": 3,
+      "title": "Premium Collection",
+      "subtitle": "Luxury Fashion at Affordable Prices",
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=1400&h=600&fit=crop",
+      "buttonText": "View Collection",
+      "buttonLink": "/products",
+      "type": "hero"
+    },
+    {
+      "id": 4,
+      "title": "Flat 30% Off on Men's Fashion",
+      "subtitle": "Use code: MEN30",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&h=300&fit=crop",
+      "buttonText": "Shop Men",
+      "buttonLink": "/men",
+      "type": "promo"
+    },
+    {
+      "id": 5,
+      "title": "Buy 2 Get 1 Free on Women's Wear",
+      "subtitle": "Limited Time Offer",
+      "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&h=300&fit=crop",
+      "buttonText": "Shop Women",
+      "buttonLink": "/women",
+      "type": "promo"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "items": [
+        {
+          "productId": 1,
+          "productName": "Classic Oxford Shirt",
+          "productPrice": 2499,
+          "quantity": 1,
+          "size": "M",
+          "color": "White"
+        }
+      ],
+      "totalAmount": 2949,
+      "tax": 450,
+      "shippingAddress": {
+        "fullName": "Rahul Sharma",
+        "address": "456 Style Avenue",
+        "city": "Delhi",
+        "state": "DL",
+        "pincode": "110001",
+        "phone": "9876543211"
+      },
+      "status": "delivered",
+      "paymentMethod": "cod",
+      "orderDate": "2026-06-10T10:30:00Z",
+      "deliveryDate": "2026-06-15T14:00:00Z"
+    },
+    {
+      "userId": 4,
+      "items": [
+        {
+          "productId": 3,
+          "productName": "Premium Leather Jacket",
+          "productPrice": 7999,
+          "quantity": 1,
+          "size": "S",
+          "color": "Black"
+        }
+      ],
+      "totalAmount": 9439,
+      "tax": 1440,
+      "shippingAddress": {
+        "fullName": "mani",
+        "address": "Hyderabad",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "pincode": "500062",
+        "phone": "9287802765"
+      },
+      "paymentMethod": "upi",
+      "orderDate": "2026-06-17T10:53:30.769Z",
+      "status": "pending",
+      "id": 2
+    },
+    {
+      "userId": 4,
+      "items": [
+        {
+          "productId": 31,
+          "productName": "Genuine Leather Belt",
+          "productPrice": 1299,
+          "quantity": 1,
+          "size": "S",
+          "color": "Black/Brown"
+        }
+      ],
+      "totalAmount": 1632,
+      "tax": 234,
+      "shippingAddress": {
+        "fullName": "mani",
+        "address": "Hyd",
+        "city": "Hyd",
+        "state": "Telangana",
+        "pincode": "500062",
+        "phone": "9876428657"
+      },
+      "paymentMethod": "cod",
+      "orderDate": "2026-06-17T10:54:10.935Z",
+      "status": "pending",
+      "id": 3
     }
   ]
 }
