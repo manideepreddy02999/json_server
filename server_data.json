@@ -1,6 +1,3 @@
-
-
-
 {
   "users": [
     {
@@ -38,253 +35,262 @@
       "id": 4
     }
   ],
-    "products": [
+  "products": [
     {
       "id": 1,
-      "productName": "Casual Jean 1",
-      "productPrice": 1040,
-      "originalPrice": 1255,
+      "productName": "Classic Oxford Shirt",
+      "productPrice": 2499,
+      "originalPrice": 3999,
       "productImageUrl": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=500&fit=crop",
       "category": "men",
-      "subcategory": "jeans",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality jeans from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
+      "subcategory": "shirts",
+      "brand": "Fashion Hub Originals",
+      "description": "Premium cotton Oxford shirt with a classic fit. Perfect for both formal and casual occasions. Features a button-down collar and chest pocket.",
       "sizes": [
-        "XXL",
+        "S",
+        "M",
         "L",
-        "S"
+        "XL",
+        "XXL"
       ],
       "colors": [
-        "Olive",
-        "Grey",
-        "Beige",
-        "Charcoal"
+        "White",
+        "Blue",
+        "Pink"
       ],
-      "rating": 4.6,
-      "reviewCount": 438,
+      "rating": 4.5,
+      "reviewCount": 128,
       "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
+      "isFeatured": true,
+      "isTrending": false,
       "isNewArrival": true
     },
     {
       "id": 2,
-      "productName": "Essential Sweater 2",
-      "productPrice": 6373,
-      "originalPrice": 10353,
+      "productName": "Slim Fit Denim Jeans",
+      "productPrice": 1899,
+      "originalPrice": 2999,
       "productImageUrl": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop",
       "category": "men",
-      "subcategory": "sweaters",
-      "brand": "Peak Performance",
-      "description": "High-quality sweaters from Peak Performance. Designed for comfort and style. Features premium fabric and durable construction.",
+      "subcategory": "jeans",
+      "brand": "Urban Edge",
+      "description": "Comfortable slim fit denim jeans with stretch fabric. Dark wash finish with subtle whiskering details.",
       "sizes": [
-        "L",
-        "S",
-        "XXL",
-        "34"
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
       ],
       "colors": [
-        "Grey",
-        "Burgundy",
-        "Navy",
-        "Beige"
+        "Dark Blue",
+        "Black",
+        "Light Blue"
       ],
-      "rating": 4.1,
-      "reviewCount": 39,
+      "rating": 4.3,
+      "reviewCount": 256,
       "inStock": true,
-      "isFeatured": true,
+      "isFeatured": false,
       "isTrending": true,
       "isNewArrival": false
     },
     {
       "id": 3,
-      "productName": "Essential Trouser 3",
-      "productPrice": 4954,
-      "originalPrice": 6118,
+      "productName": "Premium Leather Jacket",
+      "productPrice": 7999,
+      "originalPrice": 12999,
       "productImageUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop",
       "category": "men",
-      "subcategory": "trousers",
+      "subcategory": "jackets",
       "brand": "Royal Leather Co.",
-      "description": "High-quality trousers from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
+      "description": "Genuine leather jacket with a modern biker style. Quilted lining for warmth. Features multiple zip pockets.",
       "sizes": [
-        "36",
-        "XL",
-        "L",
-        "30",
-        "32"
-      ],
-      "colors": [
-        "White",
-        "Black"
-      ],
-      "rating": 4.8,
-      "reviewCount": 456,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 4,
-      "productName": "Urban Short 4",
-      "productPrice": 4085,
-      "originalPrice": 5666,
-      "productImageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "shorts",
-      "brand": "Coastal Living",
-      "description": "High-quality shorts from Coastal Living. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
+        "S",
         "M",
-        "34",
+        "L",
         "XL"
       ],
       "colors": [
         "Black",
-        "Grey"
+        "Brown"
       ],
-      "rating": 4.2,
-      "reviewCount": 124,
+      "rating": 4.7,
+      "reviewCount": 89,
       "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
+      "isFeatured": true,
+      "isTrending": true,
       "isNewArrival": false
     },
     {
-      "id": 5,
-      "productName": "Casual Hoodie 5",
-      "productPrice": 7790,
-      "originalPrice": 12340,
-      "productImageUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=500&fit=crop",
+      "id": 4,
+      "productName": "Casual Crew Neck T-Shirt",
+      "productPrice": 799,
+      "originalPrice": 1299,
+      "productImageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop",
       "category": "men",
-      "subcategory": "hoodies",
+      "subcategory": "tshirts",
       "brand": "Street Style",
-      "description": "High-quality hoodies from Street Style. Designed for comfort and style. Features premium fabric and durable construction.",
+      "description": "Soft cotton crew neck t-shirt with a relaxed fit. Available in multiple vibrant colors. Perfect for everyday wear.",
       "sizes": [
+        "S",
+        "M",
         "L",
-        "34",
-        "30"
-      ],
-      "colors": [
-        "Olive",
-        "White",
-        "Black"
-      ],
-      "rating": 4.7,
-      "reviewCount": 434,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 6,
-      "productName": "Premium Jean 6",
-      "productPrice": 3686,
-      "originalPrice": 6059,
-      "productImageUrl": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "jeans",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality jeans from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
-        "36",
+        "XL",
         "XXL"
       ],
       "colors": [
-        "Beige",
+        "White",
+        "Black",
         "Navy",
-        "Charcoal",
-        "Olive"
+        "Red",
+        "Green"
       ],
-      "rating": 4.7,
-      "reviewCount": 197,
+      "rating": 4.2,
+      "reviewCount": 412,
       "inStock": true,
-      "isFeatured": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 5,
+      "productName": "Formal Chino Trousers",
+      "productPrice": 1699,
+      "originalPrice": 2499,
+      "productImageUrl": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "trousers",
+      "brand": "Fashion Hub Originals",
+      "description": "Tailored chino trousers in premium cotton twill. Slim fit with a flat front design. Great for office or smart-casual looks.",
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Khaki",
+        "Navy",
+        "Olive",
+        "Black"
+      ],
+      "rating": 4.4,
+      "reviewCount": 167,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 6,
+      "productName": "Printed Polo T-Shirt",
+      "productPrice": 1199,
+      "originalPrice": 1799,
+      "productImageUrl": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400&h=500&fit=crop",
+      "category": "men",
+      "subcategory": "tshirts",
+      "brand": "Urban Edge",
+      "description": "Stylish polo t-shirt with geometric print. Piqué cotton fabric with ribbed collar and cuffs.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Navy",
+        "Maroon"
+      ],
+      "rating": 4.1,
+      "reviewCount": 93,
+      "inStock": true,
+      "isFeatured": false,
       "isTrending": false,
       "isNewArrival": true
     },
     {
       "id": 7,
-      "productName": "Modern Sweater 7",
-      "productPrice": 6830,
-      "originalPrice": 11740,
+      "productName": "Linen Summer Shirt",
+      "productPrice": 1999,
+      "originalPrice": 2999,
       "productImageUrl": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=500&fit=crop",
       "category": "men",
-      "subcategory": "sweaters",
-      "brand": "Fashion Hub Originals",
-      "description": "High-quality sweaters from Fashion Hub Originals. Designed for comfort and style. Features premium fabric and durable construction.",
+      "subcategory": "shirts",
+      "brand": "Coastal Living",
+      "description": "Breathable linen shirt perfect for summer. Relaxed fit with a spread collar. Lightweight and comfortable.",
       "sizes": [
-        "M",
-        "32",
-        "36",
         "S",
-        "XXL"
-      ],
-      "colors": [
-        "Charcoal",
-        "Navy",
-        "White"
-      ],
-      "rating": 4.5,
-      "reviewCount": 123,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 8,
-      "productName": "Premium Trouser 8",
-      "productPrice": 4545,
-      "originalPrice": 7771,
-      "productImageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "trousers",
-      "brand": "Peak Performance",
-      "description": "High-quality trousers from Peak Performance. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
         "M",
-        "30",
-        "32",
         "L",
-        "S"
+        "XL"
       ],
       "colors": [
         "White",
-        "Grey"
+        "Sky Blue",
+        "Beige"
       ],
-      "rating": 5.0,
-      "reviewCount": 406,
+      "rating": 4.6,
+      "reviewCount": 74,
       "inStock": true,
-      "isFeatured": false,
+      "isFeatured": true,
       "isTrending": false,
       "isNewArrival": true
     },
     {
-      "id": 9,
-      "productName": "Essential Jacket 9",
-      "productPrice": 4884,
-      "originalPrice": 7191,
-      "productImageUrl": "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=400&h=500&fit=crop",
+      "id": 8,
+      "productName": "Bomber Jacket",
+      "productPrice": 3499,
+      "originalPrice": 5499,
+      "productImageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop",
       "category": "men",
       "subcategory": "jackets",
-      "brand": "Coastal Living",
-      "description": "High-quality jackets from Coastal Living. Designed for comfort and style. Features premium fabric and durable construction.",
+      "brand": "Street Style",
+      "description": "Classic bomber jacket with ribbed cuffs and hem. Lightweight polyester shell with satin lining.",
       "sizes": [
-        "34",
-        "XXL",
+        "S",
         "M",
-        "36",
-        "S"
+        "L",
+        "XL"
       ],
       "colors": [
         "Black",
-        "White"
+        "Olive",
+        "Navy"
       ],
-      "rating": 4.7,
-      "reviewCount": 324,
+      "rating": 4.3,
+      "reviewCount": 156,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 9,
+      "productName": "Floral Maxi Dress",
+      "productPrice": 2799,
+      "originalPrice": 4499,
+      "productImageUrl": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "dresses",
+      "brand": "Elegance",
+      "description": "Stunning floral print maxi dress with a flowing silhouette. V-neckline with adjustable tie waist. Perfect for summer outings.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blue Floral",
+        "Red Floral",
+        "Black Floral"
+      ],
+      "rating": 4.6,
+      "reviewCount": 203,
       "inStock": true,
       "isFeatured": true,
       "isTrending": true,
@@ -292,165 +298,169 @@
     },
     {
       "id": 10,
-      "productName": "Classic Oxford Shirt 10",
-      "productPrice": 3620,
-      "originalPrice": 5370,
-      "productImageUrl": "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "shirts",
-      "brand": "Street Style",
-      "description": "High-quality shirts from Street Style. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Silk Blouse Top",
+      "productPrice": 1899,
+      "originalPrice": 2999,
+      "productImageUrl": "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "tops",
+      "brand": "Chic Studio",
+      "description": "Luxurious silk blouse with a relaxed fit. Features delicate button-front closure and rolled sleeves.",
       "sizes": [
-        "36",
-        "34",
-        "30"
-      ],
-      "colors": [
-        "Charcoal",
-        "Beige",
-        "Olive",
-        "Burgundy"
-      ],
-      "rating": 4.8,
-      "reviewCount": 82,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 11,
-      "productName": "Modern Jacket 11",
-      "productPrice": 8040,
-      "originalPrice": 14440,
-      "productImageUrl": "https://images.unsplash.com/photo-1618354691373-d851c5c5a9ad?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "jackets",
-      "brand": "Urban Edge",
-      "description": "High-quality jackets from Urban Edge. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
+        "XS",
         "S",
-        "30"
+        "M",
+        "L"
       ],
       "colors": [
-        "Navy",
-        "Black",
-        "Burgundy",
-        "White"
+        "Ivory",
+        "Blush",
+        "Emerald"
       ],
-      "rating": 4.2,
-      "reviewCount": 192,
+      "rating": 4.4,
+      "reviewCount": 87,
       "inStock": true,
       "isFeatured": false,
-      "isTrending": false,
+      "isTrending": true,
       "isNewArrival": false
     },
     {
-      "id": 12,
-      "productName": "Urban Short 12",
-      "productPrice": 8825,
-      "originalPrice": 11625,
-      "productImageUrl": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "shorts",
-      "brand": "Urban Edge",
-      "description": "High-quality shorts from Urban Edge. Designed for comfort and style. Features premium fabric and durable construction.",
+      "id": 11,
+      "productName": "A-Line Midi Skirt",
+      "productPrice": 1499,
+      "originalPrice": 2299,
+      "productImageUrl": "https://images.unsplash.com/photo-1583496661160-fb5886a0uj9a?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "skirts",
+      "brand": "Elegance",
+      "description": "Elegant A-line midi skirt in premium fabric. Features a high waist with concealed side zip. Versatile styling options.",
       "sizes": [
-        "L",
+        "XS",
         "S",
-        "32",
-        "M"
+        "M",
+        "L",
+        "XL"
       ],
       "colors": [
-        "Olive",
-        "Charcoal",
-        "Beige",
-        "Black"
+        "Black",
+        "Navy",
+        "Burgundy",
+        "Camel"
+      ],
+      "rating": 4.3,
+      "reviewCount": 145,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": true
+    },
+    {
+      "id": 12,
+      "productName": "Banarasi Silk Saree",
+      "productPrice": 5999,
+      "originalPrice": 8999,
+      "productImageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "sarees",
+      "brand": "Heritage Weaves",
+      "description": "Exquisite Banarasi silk saree with intricate gold zari work. Comes with a matching blouse piece. Perfect for festive occasions.",
+      "sizes": [
+        "Free Size"
+      ],
+      "colors": [
+        "Red",
+        "Royal Blue",
+        "Green",
+        "Purple"
       ],
       "rating": 4.8,
-      "reviewCount": 280,
+      "reviewCount": 312,
       "inStock": true,
       "isFeatured": true,
-      "isTrending": false,
+      "isTrending": true,
       "isNewArrival": false
     },
     {
       "id": 13,
-      "productName": "Classic Short 13",
-      "productPrice": 7075,
-      "originalPrice": 8545,
-      "productImageUrl": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "shorts",
-      "brand": "Coastal Living",
-      "description": "High-quality shorts from Coastal Living. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Embroidered Anarkali Kurti",
+      "productPrice": 2299,
+      "originalPrice": 3499,
+      "productImageUrl": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "kurtis",
+      "brand": "Ethnic Vogue",
+      "description": "Beautiful Anarkali style kurti with delicate thread embroidery. Flared silhouette with three-quarter sleeves.",
       "sizes": [
-        "XXL",
+        "S",
+        "M",
         "L",
-        "34"
+        "XL",
+        "XXL"
       ],
       "colors": [
-        "Grey",
-        "Black"
+        "Teal",
+        "Maroon",
+        "Mustard"
       ],
-      "rating": 4.1,
-      "reviewCount": 102,
+      "rating": 4.5,
+      "reviewCount": 178,
       "inStock": true,
       "isFeatured": false,
-      "isTrending": true,
+      "isTrending": false,
       "isNewArrival": true
     },
     {
       "id": 14,
-      "productName": "Elegant Oxford Shirt 14",
-      "productPrice": 8693,
-      "originalPrice": 15124,
-      "productImageUrl": "https://images.unsplash.com/photo-1603252109101-29a581227df7?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "shirts",
-      "brand": "Urban Edge",
-      "description": "High-quality shirts from Urban Edge. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Wrap Around Dress",
+      "productPrice": 2199,
+      "originalPrice": 3299,
+      "productImageUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "dresses",
+      "brand": "Chic Studio",
+      "description": "Flattering wrap-around dress in georgette fabric. Features a V-neck and flutter sleeves. Tie-waist for adjustable fit.",
       "sizes": [
-        "XL",
+        "XS",
+        "S",
         "M",
-        "34"
+        "L"
       ],
       "colors": [
-        "Charcoal",
-        "Navy",
+        "Wine",
+        "Teal",
         "Black"
       ],
-      "rating": 4.3,
-      "reviewCount": 333,
+      "rating": 4.4,
+      "reviewCount": 99,
       "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
+      "isFeatured": true,
+      "isTrending": false,
       "isNewArrival": true
     },
     {
       "id": 15,
-      "productName": "Essential Trouser 15",
-      "productPrice": 1213,
-      "originalPrice": 2058,
-      "productImageUrl": "https://images.unsplash.com/photo-1516257984166-af59b7d7aae6?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "trousers",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality trousers from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Crop Top with Ruffle",
+      "productPrice": 999,
+      "originalPrice": 1599,
+      "productImageUrl": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "tops",
+      "brand": "Street Style",
+      "description": "Trendy crop top with ruffled hem and puff sleeves. Made from soft cotton blend. Perfect for a fun casual look.",
       "sizes": [
-        "XXL",
-        "36",
-        "XL",
-        "L",
-        "34"
+        "XS",
+        "S",
+        "M",
+        "L"
       ],
       "colors": [
-        "Beige",
-        "Olive"
+        "White",
+        "Yellow",
+        "Pink",
+        "Lavender"
       ],
-      "rating": 4.7,
-      "reviewCount": 161,
+      "rating": 4.1,
+      "reviewCount": 67,
       "inStock": true,
       "isFeatured": false,
       "isTrending": true,
@@ -458,25 +468,28 @@
     },
     {
       "id": 16,
-      "productName": "Casual Tshirt 16",
-      "productPrice": 6258,
-      "originalPrice": 7895,
-      "productImageUrl": "https://images.unsplash.com/photo-1507679799987-c7377f5f59f0?w=400&h=500&fit=crop",
-      "category": "men",
-      "subcategory": "tshirts",
-      "brand": "Coastal Living",
-      "description": "High-quality tshirts from Coastal Living. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Palazzo Pants",
+      "productPrice": 1299,
+      "originalPrice": 1999,
+      "productImageUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=500&fit=crop",
+      "category": "women",
+      "subcategory": "trousers",
+      "brand": "Elegance",
+      "description": "Flowing palazzo pants in lightweight fabric. High-waist design with pleated front. Incredibly comfortable and stylish.",
       "sizes": [
-        "32",
-        "30",
-        "M"
+        "S",
+        "M",
+        "L",
+        "XL"
       ],
       "colors": [
-        "Grey",
-        "Olive"
+        "Black",
+        "White",
+        "Olive",
+        "Rust"
       ],
-      "rating": 4.7,
-      "reviewCount": 432,
+      "rating": 4.2,
+      "reviewCount": 134,
       "inStock": true,
       "isFeatured": false,
       "isTrending": false,
@@ -484,252 +497,260 @@
     },
     {
       "id": 17,
-      "productName": "Urban Jumpsuit 1",
-      "productPrice": 4542,
-      "originalPrice": 7056,
-      "productImageUrl": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "jumpsuits",
-      "brand": "Ethnic Vogue",
-      "description": "High-quality jumpsuits from Ethnic Vogue. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Kids Cartoon Print T-Shirt",
+      "productPrice": 599,
+      "originalPrice": 899,
+      "productImageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "tshirts",
+      "brand": "Little Stars",
+      "description": "Fun cartoon print t-shirt for kids. Soft 100% cotton fabric. Ribbed crew neck for comfortable fit.",
       "sizes": [
-        "M",
-        "S",
-        "Free Size",
-        "L"
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
       ],
       "colors": [
-        "Mustard",
-        "Emerald",
+        "Yellow",
         "Blue",
-        "Black"
+        "Red",
+        "Green"
       ],
       "rating": 4.5,
-      "reviewCount": 408,
+      "reviewCount": 267,
+      "inStock": true,
+      "isFeatured": true,
+      "isTrending": true,
+      "isNewArrival": true
+    },
+    {
+      "id": 18,
+      "productName": "Kids Party Dress",
+      "productPrice": 1499,
+      "originalPrice": 2499,
+      "productImageUrl": "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "dresses",
+      "brand": "Tiny Fashion",
+      "description": "Adorable party dress with tulle skirt and sequin bodice. Perfect for birthdays and special occasions.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "White",
+        "Lavender"
+      ],
+      "rating": 4.7,
+      "reviewCount": 189,
       "inStock": true,
       "isFeatured": true,
       "isTrending": false,
       "isNewArrival": true
     },
     {
-      "id": 18,
-      "productName": "Classic Jumpsuit 2",
-      "productPrice": 6105,
-      "originalPrice": 10868,
-      "productImageUrl": "https://images.unsplash.com/photo-1564257631407-4deb1f99d992?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "jumpsuits",
-      "brand": "Chic Studio",
-      "description": "High-quality jumpsuits from Chic Studio. Designed for comfort and style. Features premium fabric and durable construction.",
+      "id": 19,
+      "productName": "Kids Denim Shorts",
+      "productPrice": 699,
+      "originalPrice": 999,
+      "productImageUrl": "https://images.unsplash.com/photo-1543087903-1bf29d7047ea?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "shorts",
+      "brand": "Little Stars",
+      "description": "Comfortable denim shorts with elastic waistband. Durable fabric with fun wash effect. Perfect for active play.",
       "sizes": [
-        "XL",
-        "Free Size",
-        "XS",
-        "S",
-        "L"
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
       ],
       "colors": [
-        "Emerald",
-        "White",
-        "Mustard",
-        "Blue"
+        "Blue",
+        "Light Blue"
       ],
-      "rating": 4.5,
-      "reviewCount": 107,
+      "rating": 4.3,
+      "reviewCount": 145,
       "inStock": true,
       "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 19,
-      "productName": "Modern Jumpsuit 3",
-      "productPrice": 4419,
-      "originalPrice": 5796,
-      "productImageUrl": "https://images.unsplash.com/photo-1583496661160-fb5886a0uj9a?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "jumpsuits",
-      "brand": "Chic Studio",
-      "description": "High-quality jumpsuits from Chic Studio. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
-        "XS",
-        "Free Size",
-        "S"
-      ],
-      "colors": [
-        "Pink",
-        "Teal"
-      ],
-      "rating": 4.5,
-      "reviewCount": 232,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
+      "isTrending": true,
       "isNewArrival": false
     },
     {
       "id": 20,
-      "productName": "Elegant Trouser 4",
-      "productPrice": 5641,
-      "originalPrice": 7111,
-      "productImageUrl": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "trousers",
-      "brand": "Heritage Weaves",
-      "description": "High-quality trousers from Heritage Weaves. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Kids Tracksuit Set",
+      "productPrice": 1299,
+      "originalPrice": 1999,
+      "productImageUrl": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "sets",
+      "brand": "Tiny Fashion",
+      "description": "Cozy tracksuit set with hoodie and joggers. Fleece-lined for warmth. Features fun printed design.",
       "sizes": [
-        "XL",
-        "S",
-        "XS",
-        "M",
-        "L"
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
       ],
       "colors": [
-        "Lavender",
-        "Teal",
-        "White",
-        "Emerald"
+        "Grey",
+        "Navy",
+        "Red"
       ],
-      "rating": 4.8,
-      "reviewCount": 468,
+      "rating": 4.4,
+      "reviewCount": 98,
       "inStock": true,
-      "isFeatured": true,
+      "isFeatured": false,
       "isTrending": false,
-      "isNewArrival": false
+      "isNewArrival": true
     },
     {
       "id": 21,
-      "productName": "Casual Cardigan 5",
-      "productPrice": 3061,
-      "originalPrice": 3690,
-      "productImageUrl": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "cardigans",
-      "brand": "Elegance",
-      "description": "High-quality cardigans from Elegance. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Kids Raincoat Jacket",
+      "productPrice": 899,
+      "originalPrice": 1499,
+      "productImageUrl": "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "jackets",
+      "brand": "Little Stars",
+      "description": "Waterproof raincoat with fun patterns. Lightweight with hood and snap-button closure. Keeps kids dry and stylish.",
       "sizes": [
-        "S",
-        "XL",
-        "XS"
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
       ],
       "colors": [
-        "Mustard",
-        "Lavender",
-        "Emerald"
+        "Yellow",
+        "Blue",
+        "Pink"
       ],
-      "rating": 4.8,
-      "reviewCount": 362,
+      "rating": 4.2,
+      "reviewCount": 76,
       "inStock": true,
-      "isFeatured": true,
+      "isFeatured": false,
       "isTrending": false,
       "isNewArrival": false
     },
     {
       "id": 22,
-      "productName": "Elegant Top 6",
-      "productPrice": 9280,
-      "originalPrice": 16475,
-      "productImageUrl": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "tops",
-      "brand": "Heritage Weaves",
-      "description": "High-quality tops from Heritage Weaves. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Kids Ethnic Kurta Set",
+      "productPrice": 1199,
+      "originalPrice": 1899,
+      "productImageUrl": "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=400&h=500&fit=crop",
+      "category": "kids",
+      "subcategory": "sets",
+      "brand": "Tiny Fashion",
+      "description": "Traditional kurta and pajama set for boys. Embroidered neckline with comfortable cotton fabric.",
       "sizes": [
-        "L",
-        "XL",
-        "M"
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
       ],
       "colors": [
-        "Emerald",
-        "Lavender",
-        "Black",
-        "Pink"
+        "White",
+        "Cream",
+        "Light Blue"
       ],
-      "rating": 4.1,
-      "reviewCount": 460,
+      "rating": 4.6,
+      "reviewCount": 112,
       "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
+      "isFeatured": true,
+      "isTrending": false,
       "isNewArrival": true
     },
     {
       "id": 23,
-      "productName": "Classic Saree 7",
-      "productPrice": 6198,
-      "originalPrice": 10666,
-      "productImageUrl": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "sarees",
-      "brand": "Elegance",
-      "description": "High-quality sarees from Elegance. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Classic White Sneakers",
+      "productPrice": 3499,
+      "originalPrice": 4999,
+      "productImageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "sneakers",
+      "brand": "StepUp",
+      "description": "Minimalist white sneakers with premium leather upper. Cushioned insole for all-day comfort. Versatile and timeless design.",
       "sizes": [
-        "XL",
-        "S",
-        "M",
-        "L"
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
       ],
       "colors": [
-        "Black",
-        "Lavender"
+        "White",
+        "White/Navy",
+        "White/Red"
       ],
       "rating": 4.6,
-      "reviewCount": 130,
+      "reviewCount": 345,
       "inStock": true,
       "isFeatured": true,
       "isTrending": true,
-      "isNewArrival": false
+      "isNewArrival": true
     },
     {
       "id": 24,
-      "productName": "Classic Trouser 8",
-      "productPrice": 9616,
-      "originalPrice": 14200,
-      "productImageUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "trousers",
-      "brand": "Urban Grace",
-      "description": "High-quality trousers from Urban Grace. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Oxford Formal Shoes",
+      "productPrice": 4999,
+      "originalPrice": 6999,
+      "productImageUrl": "https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "formal",
+      "brand": "Royal Leather Co.",
+      "description": "Handcrafted genuine leather Oxford shoes. Blake-stitched construction. Burnished cap toe with leather sole.",
       "sizes": [
-        "XS",
-        "M",
-        "XL",
-        "S"
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
       ],
       "colors": [
-        "Red",
-        "Emerald",
-        "Black"
+        "Black",
+        "Tan",
+        "Burgundy"
       ],
       "rating": 4.7,
-      "reviewCount": 472,
+      "reviewCount": 187,
       "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
+      "isFeatured": true,
+      "isTrending": false,
       "isNewArrival": false
     },
     {
       "id": 25,
-      "productName": "Modern Top 9",
-      "productPrice": 3925,
-      "originalPrice": 5511,
-      "productImageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "tops",
-      "brand": "Velvet Rose",
-      "description": "High-quality tops from Velvet Rose. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Stiletto Heels",
+      "productPrice": 2999,
+      "originalPrice": 4499,
+      "productImageUrl": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "heels",
+      "brand": "Elegance",
+      "description": "Elegant stiletto heels with pointed toe. Patent leather finish. 4-inch heel height. Perfect for parties and events.",
       "sizes": [
-        "XL",
-        "Free Size",
-        "S"
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
       ],
       "colors": [
-        "White",
         "Black",
-        "Blue"
+        "Red",
+        "Nude"
       ],
-      "rating": 4.0,
-      "reviewCount": 106,
+      "rating": 4.3,
+      "reviewCount": 129,
       "inStock": true,
       "isFeatured": false,
       "isTrending": true,
@@ -737,79 +758,84 @@
     },
     {
       "id": 26,
-      "productName": "Classic Saree 10",
-      "productPrice": 7311,
-      "originalPrice": 12146,
-      "productImageUrl": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "sarees",
-      "brand": "Bloom & Co.",
-      "description": "High-quality sarees from Bloom & Co.. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Running Sports Shoes",
+      "productPrice": 2799,
+      "originalPrice": 3999,
+      "productImageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "sports",
+      "brand": "StepUp",
+      "description": "High-performance running shoes with breathable mesh upper. Responsive cushioning technology. Lightweight and flexible.",
       "sizes": [
-        "M",
-        "S",
-        "Free Size"
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
       ],
       "colors": [
-        "Black",
-        "Emerald"
+        "Black/Red",
+        "Blue/White",
+        "Grey/Neon"
       ],
       "rating": 4.5,
-      "reviewCount": 401,
+      "reviewCount": 278,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": true,
+      "isNewArrival": false
+    },
+    {
+      "id": 27,
+      "productName": "Casual Loafers",
+      "productPrice": 1999,
+      "originalPrice": 2999,
+      "productImageUrl": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&h=500&fit=crop",
+      "category": "shoes",
+      "subcategory": "casual",
+      "brand": "Coastal Living",
+      "description": "Suede casual loafers with moccasin stitching. Flexible rubber sole. Slip-on convenience with a polished look.",
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "Tan",
+        "Navy",
+        "Grey"
+      ],
+      "rating": 4.2,
+      "reviewCount": 95,
       "inStock": true,
       "isFeatured": false,
       "isTrending": false,
       "isNewArrival": true
     },
     {
-      "id": 27,
-      "productName": "Casual Cardigan 11",
-      "productPrice": 3601,
-      "originalPrice": 5508,
-      "productImageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "cardigans",
-      "brand": "Velvet Rose",
-      "description": "High-quality cardigans from Velvet Rose. Designed for comfort and style. Features premium fabric and durable construction.",
+      "id": 28,
+      "productName": "Chronograph Watch",
+      "productPrice": 6999,
+      "originalPrice": 9999,
+      "productImageUrl": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "watches",
+      "brand": "TimeKeeper",
+      "description": "Stainless steel chronograph watch with sapphire crystal glass. Water-resistant up to 100m. Japanese quartz movement.",
       "sizes": [
-        "M",
-        "L",
         "Free Size"
       ],
       "colors": [
-        "White",
-        "Red",
-        "Pink"
+        "Silver",
+        "Gold",
+        "Rose Gold",
+        "Black"
       ],
-      "rating": 4.3,
-      "reviewCount": 356,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 28,
-      "productName": "Elegant Skirt 12",
-      "productPrice": 1216,
-      "originalPrice": 1753,
-      "productImageUrl": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "skirts",
-      "brand": "Elegance",
-      "description": "High-quality skirts from Elegance. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
-        "XS",
-        "Free Size",
-        "S"
-      ],
-      "colors": [
-        "Pink",
-        "Red"
-      ],
-      "rating": 4.9,
-      "reviewCount": 436,
+      "rating": 4.8,
+      "reviewCount": 256,
       "inStock": true,
       "isFeatured": true,
       "isTrending": true,
@@ -817,1458 +843,105 @@
     },
     {
       "id": 29,
-      "productName": "Elegant Jumpsuit 13",
-      "productPrice": 3469,
-      "originalPrice": 5902,
-      "productImageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "jumpsuits",
-      "brand": "Heritage Weaves",
-      "description": "High-quality jumpsuits from Heritage Weaves. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Leather Tote Bag",
+      "productPrice": 3999,
+      "originalPrice": 5999,
+      "productImageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "bags",
+      "brand": "Royal Leather Co.",
+      "description": "Spacious leather tote bag with multiple compartments. Zip-top closure with inner pockets. Suitable for work and travel.",
       "sizes": [
-        "M",
-        "XS",
-        "L",
-        "XL",
         "Free Size"
       ],
       "colors": [
-        "Emerald",
-        "Mustard",
-        "Teal",
-        "Black"
+        "Brown",
+        "Black",
+        "Tan"
       ],
       "rating": 4.5,
-      "reviewCount": 140,
+      "reviewCount": 178,
       "inStock": true,
       "isFeatured": true,
-      "isTrending": true,
+      "isTrending": false,
       "isNewArrival": false
     },
     {
       "id": 30,
-      "productName": "Casual Cardigan 14",
-      "productPrice": 7155,
-      "originalPrice": 9792,
-      "productImageUrl": "https://images.unsplash.com/photo-1554412930-c14187d3de77?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "cardigans",
-      "brand": "Elegance",
-      "description": "High-quality cardigans from Elegance. Designed for comfort and style. Features premium fabric and durable construction.",
+      "productName": "Aviator Sunglasses",
+      "productPrice": 1999,
+      "originalPrice": 2999,
+      "productImageUrl": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "sunglasses",
+      "brand": "ShadesMaster",
+      "description": "Classic aviator sunglasses with UV400 protection. Metal frame with polarized lenses. Comes with a premium carry case.",
       "sizes": [
-        "M",
-        "XL",
-        "S",
-        "L",
-        "XS"
+        "Free Size"
       ],
       "colors": [
-        "Emerald",
-        "Black",
-        "Mustard"
+        "Gold/Green",
+        "Silver/Blue",
+        "Black/Grey"
       ],
-      "rating": 4.2,
-      "reviewCount": 141,
+      "rating": 4.4,
+      "reviewCount": 203,
       "inStock": true,
       "isFeatured": false,
       "isTrending": true,
-      "isNewArrival": false
+      "isNewArrival": true
     },
     {
       "id": 31,
-      "productName": "Casual Top 15",
-      "productPrice": 8988,
-      "originalPrice": 14028,
-      "productImageUrl": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "tops",
-      "brand": "Ethnic Vogue",
-      "description": "High-quality tops from Ethnic Vogue. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "XS",
-        "S",
-        "M",
-        "Free Size",
-        "L"
-      ],
-      "colors": [
-        "Mustard",
-        "Red",
-        "Teal",
-        "Emerald"
-      ],
-      "rating": 4.3,
-      "reviewCount": 60,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 32,
-      "productName": "Premium Maxi Dress 16",
-      "productPrice": 2015,
-      "originalPrice": 2785,
-      "productImageUrl": "https://images.unsplash.com/photo-1490481651871-ab68ff25d43d?w=400&h=500&fit=crop",
-      "category": "women",
-      "subcategory": "dresses",
-      "brand": "Chic Studio",
-      "description": "High-quality dresses from Chic Studio. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "Free Size",
-        "M",
-        "XS",
-        "S"
-      ],
-      "colors": [
-        "Black",
-        "Teal"
-      ],
-      "rating": 4.2,
-      "reviewCount": 316,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 33,
-      "productName": "Casual Set 1",
-      "productPrice": 3385,
-      "originalPrice": 5077,
-      "productImageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "sets",
-      "brand": "Tiny Fashion",
-      "description": "High-quality sets from Tiny Fashion. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "10-11Y",
-        "8-9Y",
-        "2-3Y"
-      ],
-      "colors": [
-        "Red",
-        "Pink",
-        "Green"
-      ],
-      "rating": 4.8,
-      "reviewCount": 21,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 34,
-      "productName": "Essential Pajama 2",
-      "productPrice": 9001,
-      "originalPrice": 16129,
-      "productImageUrl": "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "pajamas",
-      "brand": "Playtime Pals",
-      "description": "High-quality pajamas from Playtime Pals. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8-9Y",
-        "6-7Y",
-        "12-13Y",
-        "4-5Y"
-      ],
-      "colors": [
-        "White",
-        "Blue"
-      ],
-      "rating": 4.5,
-      "reviewCount": 213,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": true
-    },
-    {
-      "id": 35,
-      "productName": "Casual Set 3",
-      "productPrice": 2859,
-      "originalPrice": 4484,
-      "productImageUrl": "https://images.unsplash.com/photo-1543087903-1bf29d7047ea?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "sets",
-      "brand": "Little Stars",
-      "description": "High-quality sets from Little Stars. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8-9Y",
-        "12-13Y",
-        "6-7Y"
-      ],
-      "colors": [
-        "Purple",
-        "Blue",
-        "Pink",
-        "Orange"
-      ],
-      "rating": 4.3,
-      "reviewCount": 30,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 36,
-      "productName": "Essential Pajama 4",
-      "productPrice": 7927,
-      "originalPrice": 9838,
-      "productImageUrl": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "pajamas",
-      "brand": "Kiddo Kingdom",
-      "description": "High-quality pajamas from Kiddo Kingdom. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8-9Y",
-        "2-3Y",
-        "12-13Y",
-        "6-7Y"
-      ],
-      "colors": [
-        "Yellow",
-        "Orange"
-      ],
-      "rating": 4.7,
-      "reviewCount": 86,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 37,
-      "productName": "Casual Romper 5",
-      "productPrice": 8265,
-      "originalPrice": 14575,
-      "productImageUrl": "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "rompers",
-      "brand": "Kiddo Kingdom",
-      "description": "High-quality rompers from Kiddo Kingdom. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8-9Y",
-        "6-7Y",
-        "10-11Y",
-        "4-5Y",
-        "12-13Y"
-      ],
-      "colors": [
-        "Blue",
-        "White"
-      ],
-      "rating": 4.5,
-      "reviewCount": 151,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 38,
-      "productName": "Elegant Jacket 6",
-      "productPrice": 3938,
-      "originalPrice": 6403,
-      "productImageUrl": "https://images.unsplash.com/photo-1514090058221-477413619bde?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "jackets",
-      "brand": "Wonder Years",
-      "description": "High-quality jackets from Wonder Years. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "4-5Y",
-        "8-9Y",
-        "12-13Y"
-      ],
-      "colors": [
-        "Pink",
-        "Yellow",
-        "Red"
-      ],
-      "rating": 5.0,
-      "reviewCount": 340,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 39,
-      "productName": "Casual Set 7",
-      "productPrice": 3170,
-      "originalPrice": 5672,
-      "productImageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "sets",
-      "brand": "Wonder Years",
-      "description": "High-quality sets from Wonder Years. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "6-7Y",
-        "12-13Y",
-        "2-3Y",
-        "4-5Y"
-      ],
-      "colors": [
-        "Orange",
-        "Red",
-        "Purple",
-        "Yellow"
-      ],
-      "rating": 4.3,
-      "reviewCount": 456,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 40,
-      "productName": "Elegant Sweater 8",
-      "productPrice": 2296,
-      "originalPrice": 4064,
-      "productImageUrl": "https://images.unsplash.com/photo-1514090058221-477413619bde?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "sweaters",
-      "brand": "Little Stars",
-      "description": "High-quality sweaters from Little Stars. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "6-7Y",
-        "10-11Y",
-        "2-3Y",
-        "4-5Y"
-      ],
-      "colors": [
-        "Orange",
-        "Red"
-      ],
-      "rating": 4.7,
-      "reviewCount": 167,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 41,
-      "productName": "Essential Pajama 9",
-      "productPrice": 1052,
-      "originalPrice": 1383,
-      "productImageUrl": "https://images.unsplash.com/photo-1519340273772-2621774323b6?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "pajamas",
-      "brand": "Little Stars",
-      "description": "High-quality pajamas from Little Stars. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "12-13Y",
-        "6-7Y",
-        "2-3Y",
-        "4-5Y",
-        "10-11Y"
-      ],
-      "colors": [
-        "Purple",
-        "Pink",
-        "Red",
-        "Orange"
-      ],
-      "rating": 5.0,
-      "reviewCount": 202,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 42,
-      "productName": "Urban Dresse 10",
-      "productPrice": 9519,
-      "originalPrice": 15834,
-      "productImageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "dresses",
-      "brand": "Playtime Pals",
-      "description": "High-quality dresses from Playtime Pals. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "6-7Y",
-        "2-3Y",
-        "12-13Y",
-        "4-5Y"
-      ],
-      "colors": [
-        "Orange",
-        "Green",
-        "Yellow"
-      ],
-      "rating": 4.8,
-      "reviewCount": 490,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 43,
-      "productName": "Elegant Jacket 11",
-      "productPrice": 5133,
-      "originalPrice": 8186,
-      "productImageUrl": "https://images.unsplash.com/photo-1514090058221-477413619bde?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "jackets",
-      "brand": "Little Stars",
-      "description": "High-quality jackets from Little Stars. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "2-3Y",
-        "6-7Y",
-        "10-11Y",
-        "4-5Y",
-        "8-9Y"
-      ],
-      "colors": [
-        "Green",
-        "Purple",
-        "Blue",
-        "Yellow"
-      ],
-      "rating": 4.1,
-      "reviewCount": 171,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 44,
-      "productName": "Classic Romper 12",
-      "productPrice": 7031,
-      "originalPrice": 10721,
-      "productImageUrl": "https://images.unsplash.com/photo-1519340273772-2621774323b6?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "rompers",
-      "brand": "Little Stars",
-      "description": "High-quality rompers from Little Stars. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8-9Y",
-        "2-3Y",
-        "6-7Y"
-      ],
-      "colors": [
-        "Green",
-        "Orange"
-      ],
-      "rating": 4.8,
-      "reviewCount": 181,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 45,
-      "productName": "Elegant Short 13",
-      "productPrice": 9417,
-      "originalPrice": 14646,
-      "productImageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "shorts",
-      "brand": "Playtime Pals",
-      "description": "High-quality shorts from Playtime Pals. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "10-11Y",
-        "2-3Y",
-        "12-13Y",
-        "4-5Y",
-        "8-9Y"
-      ],
-      "colors": [
-        "Purple",
-        "Blue"
-      ],
-      "rating": 4.1,
-      "reviewCount": 238,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 46,
-      "productName": "Elegant Sweater 14",
-      "productPrice": 4453,
-      "originalPrice": 6097,
-      "productImageUrl": "https://images.unsplash.com/photo-1514090058221-477413619bde?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "sweaters",
-      "brand": "Playtime Pals",
-      "description": "High-quality sweaters from Playtime Pals. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "6-7Y",
-        "10-11Y",
-        "4-5Y",
-        "8-9Y",
-        "12-13Y"
-      ],
-      "colors": [
-        "Pink",
-        "Green",
-        "Yellow"
-      ],
-      "rating": 4.4,
-      "reviewCount": 500,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 47,
-      "productName": "Classic Pajama 15",
-      "productPrice": 8497,
-      "originalPrice": 14985,
-      "productImageUrl": "https://images.unsplash.com/photo-1519340273772-2621774323b6?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "pajamas",
-      "brand": "Junior Joy",
-      "description": "High-quality pajamas from Junior Joy. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8-9Y",
-        "4-5Y",
-        "12-13Y",
-        "10-11Y"
-      ],
-      "colors": [
-        "Green",
-        "White"
-      ],
-      "rating": 4.2,
-      "reviewCount": 56,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 48,
-      "productName": "Classic Sweater 16",
-      "productPrice": 8204,
-      "originalPrice": 11260,
-      "productImageUrl": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&h=500&fit=crop",
-      "category": "kids",
-      "subcategory": "sweaters",
-      "brand": "Kiddo Kingdom",
-      "description": "High-quality sweaters from Kiddo Kingdom. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "4-5Y",
-        "12-13Y",
-        "10-11Y",
-        "6-7Y",
-        "2-3Y"
-      ],
-      "colors": [
-        "Yellow",
-        "White",
-        "Blue"
-      ],
-      "rating": 4.8,
-      "reviewCount": 359,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 49,
-      "productName": "Essential Sneaker 1",
-      "productPrice": 4225,
-      "originalPrice": 6398,
-      "productImageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "sneakers",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality sneakers from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8",
-        "5",
-        "4",
-        "9"
-      ],
-      "colors": [
-        "Grey",
-        "White",
-        "Red",
-        "Nude"
-      ],
-      "rating": 4.3,
-      "reviewCount": 244,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 50,
-      "productName": "Premium Sneaker 2",
-      "productPrice": 6926,
-      "originalPrice": 12247,
-      "productImageUrl": "https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "sneakers",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality sneakers from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "5",
-        "9",
-        "11"
-      ],
-      "colors": [
-        "Red",
-        "Grey"
-      ],
-      "rating": 4.9,
-      "reviewCount": 300,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 51,
-      "productName": "Premium Sneaker 3",
-      "productPrice": 1793,
-      "originalPrice": 2208,
-      "productImageUrl": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "sneakers",
-      "brand": "Velocity",
-      "description": "High-quality sneakers from Velocity. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8",
-        "4",
-        "7",
-        "6"
-      ],
-      "colors": [
-        "Black",
-        "Nude"
-      ],
-      "rating": 4.1,
-      "reviewCount": 351,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 52,
-      "productName": "Essential Sport 4",
-      "productPrice": 3398,
-      "originalPrice": 5011,
-      "productImageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "sports",
-      "brand": "Coastal Living",
-      "description": "High-quality sports from Coastal Living. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "6",
-        "10",
-        "11",
-        "4",
-        "9"
-      ],
-      "colors": [
-        "Brown",
-        "Black",
-        "Red"
-      ],
-      "rating": 4.2,
-      "reviewCount": 234,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 53,
-      "productName": "Classic Heel 5",
-      "productPrice": 8067,
-      "originalPrice": 14473,
-      "productImageUrl": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "heels",
-      "brand": "Velocity",
-      "description": "High-quality heels from Velocity. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "6",
-        "9",
-        "7",
-        "10",
-        "8"
-      ],
-      "colors": [
-        "Black",
-        "White",
-        "Tan",
-        "Navy"
-      ],
-      "rating": 4.7,
-      "reviewCount": 420,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 54,
-      "productName": "Essential Sneaker 6",
-      "productPrice": 935,
-      "originalPrice": 1593,
-      "productImageUrl": "https://images.unsplash.com/photo-1560760596911-d854c25ce03a?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "sneakers",
-      "brand": "Velocity",
-      "description": "High-quality sneakers from Velocity. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "10",
-        "11",
-        "9",
-        "6"
-      ],
-      "colors": [
-        "White",
-        "Black"
-      ],
-      "rating": 4.1,
-      "reviewCount": 369,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 55,
-      "productName": "Casual Heel 7",
-      "productPrice": 8249,
-      "originalPrice": 12489,
-      "productImageUrl": "https://images.unsplash.com/photo-1525966222450-d8ba33977a16?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "heels",
-      "brand": "Elegance",
-      "description": "High-quality heels from Elegance. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "9",
-        "5",
-        "8",
-        "10",
-        "7"
-      ],
-      "colors": [
-        "Red",
-        "White"
-      ],
-      "rating": 4.9,
-      "reviewCount": 395,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 56,
-      "productName": "Urban Heel 8",
-      "productPrice": 6524,
-      "originalPrice": 10930,
-      "productImageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "heels",
-      "brand": "StepUp",
-      "description": "High-quality heels from StepUp. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "7",
-        "5",
-        "4"
-      ],
-      "colors": [
-        "Navy",
-        "White"
-      ],
-      "rating": 4.7,
-      "reviewCount": 234,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 57,
-      "productName": "Urban Sneaker 9",
-      "productPrice": 6297,
-      "originalPrice": 9687,
-      "productImageUrl": "https://images.unsplash.com/photo-1606107557194-0eba0a403c6a?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "sneakers",
-      "brand": "Velocity",
-      "description": "High-quality sneakers from Velocity. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "5",
-        "7",
-        "6",
-        "4"
-      ],
-      "colors": [
-        "Tan",
-        "Red"
-      ],
-      "rating": 4.8,
-      "reviewCount": 303,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 58,
-      "productName": "Modern Boot 10",
-      "productPrice": 8709,
-      "originalPrice": 11630,
-      "productImageUrl": "https://images.unsplash.com/photo-1581101724821-996da6f23f6d?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "boots",
-      "brand": "Elegance",
-      "description": "High-quality boots from Elegance. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "10",
-        "11",
-        "4"
-      ],
-      "colors": [
-        "Brown",
-        "Red"
-      ],
-      "rating": 4.8,
-      "reviewCount": 286,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 59,
-      "productName": "Premium Heel 11",
-      "productPrice": 4278,
-      "originalPrice": 6403,
-      "productImageUrl": "https://images.unsplash.com/photo-1595950653109-61f44a209ef5?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "heels",
-      "brand": "Coastal Living",
-      "description": "High-quality heels from Coastal Living. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "6",
-        "5",
-        "7",
-        "9",
-        "10"
-      ],
-      "colors": [
-        "Nude",
-        "Navy",
-        "Black"
-      ],
-      "rating": 4.2,
-      "reviewCount": 324,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 60,
-      "productName": "Casual Formal 12",
-      "productPrice": 3323,
-      "originalPrice": 4792,
-      "productImageUrl": "https://images.unsplash.com/photo-1562183241-b937e95585b6?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "formal",
-      "brand": "Stride Right",
-      "description": "High-quality formal from Stride Right. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "10",
-        "11",
-        "6",
-        "4"
-      ],
-      "colors": [
-        "Nude",
-        "Black",
-        "Navy",
-        "Brown"
-      ],
-      "rating": 4.3,
-      "reviewCount": 427,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": true
-    },
-    {
-      "id": 61,
-      "productName": "Elegant Sandal 13",
-      "productPrice": 926,
-      "originalPrice": 1441,
-      "productImageUrl": "https://images.unsplash.com/photo-1512374382183-9ee242e255bb?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "sandals",
-      "brand": "Sole Mate",
-      "description": "High-quality sandals from Sole Mate. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "10",
-        "7",
-        "6",
-        "11"
-      ],
-      "colors": [
-        "Red",
-        "Black",
-        "Tan",
-        "Nude"
-      ],
-      "rating": 4.8,
-      "reviewCount": 228,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 62,
-      "productName": "Modern Formal 14",
-      "productPrice": 1791,
-      "originalPrice": 3196,
-      "productImageUrl": "https://images.unsplash.com/photo-1535043934128-245f8e22739b?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "formal",
-      "brand": "Velocity",
-      "description": "High-quality formal from Velocity. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "11",
-        "10",
-        "9"
-      ],
-      "colors": [
-        "Tan",
-        "White",
-        "Navy",
-        "Red"
-      ],
-      "rating": 5.0,
-      "reviewCount": 183,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 63,
-      "productName": "Urban Heel 15",
-      "productPrice": 6274,
-      "originalPrice": 9399,
-      "productImageUrl": "https://images.unsplash.com/photo-1460353581676-47992123dca9?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "heels",
-      "brand": "StepUp",
-      "description": "High-quality heels from StepUp. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "8",
-        "10",
-        "6",
-        "9",
-        "11"
-      ],
-      "colors": [
-        "Black",
-        "Navy"
-      ],
-      "rating": 4.5,
-      "reviewCount": 185,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": true
-    },
-    {
-      "id": 64,
-      "productName": "Urban Loafer 16",
-      "productPrice": 2981,
-      "originalPrice": 4193,
-      "productImageUrl": "https://images.unsplash.com/photo-1516478177764-623f71ff8407?w=400&h=500&fit=crop",
-      "category": "shoes",
-      "subcategory": "loafers",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality loafers from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "6",
-        "5",
-        "11",
-        "10",
-        "8"
-      ],
-      "colors": [
-        "Black",
-        "White",
-        "Nude",
-        "Navy"
-      ],
-      "rating": 5.0,
-      "reviewCount": 414,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 65,
-      "productName": "Essential Hat 1",
-      "productPrice": 4514,
-      "originalPrice": 6522,
-      "productImageUrl": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "hats",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality hats from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "M",
-        "S",
-        "L"
-      ],
-      "colors": [
-        "Brown",
-        "Silver"
-      ],
-      "rating": 4.8,
-      "reviewCount": 47,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 66,
-      "productName": "Elegant Hat 2",
-      "productPrice": 985,
-      "originalPrice": 1482,
-      "productImageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "hats",
-      "brand": "Street Style",
-      "description": "High-quality hats from Street Style. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "S",
-        "L",
-        "Free Size"
-      ],
-      "colors": [
-        "Grey",
-        "Brown",
-        "Rose Gold",
-        "Navy"
-      ],
-      "rating": 4.9,
-      "reviewCount": 130,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 67,
-      "productName": "Urban Wallet 3",
-      "productPrice": 4437,
-      "originalPrice": 5340,
-      "productImageUrl": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "wallets",
-      "brand": "Luxe Links",
-      "description": "High-quality wallets from Luxe Links. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
-        "M",
-        "Free Size",
-        "S"
-      ],
-      "colors": [
-        "Rose Gold",
-        "Brown",
-        "Tan"
-      ],
-      "rating": 5.0,
-      "reviewCount": 481,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 68,
-      "productName": "Essential Jewelry 4",
-      "productPrice": 1142,
-      "originalPrice": 1826,
+      "productName": "Genuine Leather Belt",
+      "productPrice": 1299,
+      "originalPrice": 1999,
       "productImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "jewelry",
-      "brand": "Luxe Links",
-      "description": "High-quality jewelry from Luxe Links. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "Free Size",
-        "L",
-        "XL",
-        "S"
-      ],
-      "colors": [
-        "Silver",
-        "Navy",
-        "Rose Gold",
-        "Brown"
-      ],
-      "rating": 4.4,
-      "reviewCount": 136,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 69,
-      "productName": "Premium Bag 5",
-      "productPrice": 1932,
-      "originalPrice": 3453,
-      "productImageUrl": "https://images.unsplash.com/photo-1523275335640-df0c1f9dbfbd?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "bags",
-      "brand": "Luxe Links",
-      "description": "High-quality bags from Luxe Links. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "XL",
-        "S",
-        "M",
-        "Free Size"
-      ],
-      "colors": [
-        "Brown",
-        "Navy",
-        "Tan"
-      ],
-      "rating": 5.0,
-      "reviewCount": 60,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": true
-    },
-    {
-      "id": 70,
-      "productName": "Essential Scarve 6",
-      "productPrice": 9779,
-      "originalPrice": 15981,
-      "productImageUrl": "https://images.unsplash.com/photo-1509153848315-0860141f23d4?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "scarves",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality scarves from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
-        "M",
-        "XL",
-        "S",
-        "Free Size"
-      ],
-      "colors": [
-        "Navy",
-        "Gold"
-      ],
-      "rating": 4.6,
-      "reviewCount": 470,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": true
-    },
-    {
-      "id": 71,
-      "productName": "Elegant Scarve 7",
-      "productPrice": 2206,
-      "originalPrice": 2846,
-      "productImageUrl": "https://images.unsplash.com/photo-1523175103233-3a5816961ee4?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "scarves",
-      "brand": "Adorn",
-      "description": "High-quality scarves from Adorn. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "S",
-        "XL",
-        "L",
-        "Free Size"
-      ],
-      "colors": [
-        "Navy",
-        "Tan",
-        "Gold"
-      ],
-      "rating": 4.8,
-      "reviewCount": 245,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 72,
-      "productName": "Classic Bag 8",
-      "productPrice": 6124,
-      "originalPrice": 9866,
-      "productImageUrl": "https://images.unsplash.com/photo-1535633302781-4346e3a89d18?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "bags",
-      "brand": "TimeKeeper",
-      "description": "High-quality bags from TimeKeeper. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "S",
-        "M",
-        "Free Size",
-        "L",
-        "XL"
-      ],
-      "colors": [
-        "Gold",
-        "Silver",
-        "Black"
-      ],
-      "rating": 4.1,
-      "reviewCount": 244,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 73,
-      "productName": "Classic Hat 9",
-      "productPrice": 3536,
-      "originalPrice": 5875,
-      "productImageUrl": "https://images.unsplash.com/photo-1515664069394-436736736736?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "hats",
-      "brand": "Street Style",
-      "description": "High-quality hats from Street Style. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
-        "Free Size",
-        "XL",
-        "S",
-        "M"
-      ],
-      "colors": [
-        "Rose Gold",
-        "Tan"
-      ],
-      "rating": 4.4,
-      "reviewCount": 176,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 74,
-      "productName": "Classic Hat 10",
-      "productPrice": 2031,
-      "originalPrice": 3456,
-      "productImageUrl": "https://images.unsplash.com/photo-1526173176410-f2a6046adcf9?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "hats",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality hats from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "Free Size",
-        "M",
-        "XL"
-      ],
-      "colors": [
-        "Gold",
-        "Tan",
-        "Brown",
-        "Silver"
-      ],
-      "rating": 4.4,
-      "reviewCount": 331,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": true,
-      "isNewArrival": true
-    },
-    {
-      "id": 75,
-      "productName": "Classic Wallet 11",
-      "productPrice": 7550,
-      "originalPrice": 12941,
-      "productImageUrl": "https://images.unsplash.com/photo-1512356181187-08c14e82b06e?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "wallets",
-      "brand": "Street Style",
-      "description": "High-quality wallets from Street Style. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "XL",
-        "S",
-        "M",
-        "L"
-      ],
-      "colors": [
-        "Grey",
-        "Rose Gold",
-        "Navy"
-      ],
-      "rating": 4.6,
-      "reviewCount": 193,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 76,
-      "productName": "Premium Sunglasse 12",
-      "productPrice": 7515,
-      "originalPrice": 12722,
-      "productImageUrl": "https://images.unsplash.com/photo-1508296670342-dc382260124b?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "sunglasses",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality sunglasses from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
-        "Free Size",
-        "M",
-        "XL"
-      ],
-      "colors": [
-        "Grey",
-        "Brown",
-        "Tan"
-      ],
-      "rating": 4.1,
-      "reviewCount": 127,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
-    },
-    {
-      "id": 77,
-      "productName": "Premium Belt 13",
-      "productPrice": 4727,
-      "originalPrice": 8138,
-      "productImageUrl": "https://images.unsplash.com/photo-1531206715517-5ca27c14a4ae?w=400&h=500&fit=crop",
       "category": "accessories",
       "subcategory": "belts",
       "brand": "Royal Leather Co.",
-      "description": "High-quality belts from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
+      "description": "Premium genuine leather belt with brushed metal buckle. Reversible design with black and brown sides. Adjustable fit.",
       "sizes": [
         "S",
         "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black/Brown"
+      ],
+      "rating": 4.3,
+      "reviewCount": 134,
+      "inStock": true,
+      "isFeatured": false,
+      "isTrending": false,
+      "isNewArrival": false
+    },
+    {
+      "id": 32,
+      "productName": "Canvas Backpack",
+      "productPrice": 1799,
+      "originalPrice": 2499,
+      "productImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=500&fit=crop",
+      "category": "accessories",
+      "subcategory": "bags",
+      "brand": "Street Style",
+      "description": "Durable canvas backpack with laptop compartment. Multiple pockets for organized storage. Padded straps for comfort.",
+      "sizes": [
         "Free Size"
       ],
       "colors": [
-        "Silver",
+        "Olive",
+        "Grey",
         "Black",
         "Navy"
       ],
-      "rating": 4.5,
-      "reviewCount": 255,
-      "inStock": true,
-      "isFeatured": false,
-      "isTrending": false,
-      "isNewArrival": false
-    },
-    {
-      "id": 78,
-      "productName": "Classic Scarve 14",
-      "productPrice": 2625,
-      "originalPrice": 3772,
-      "productImageUrl": "https://images.unsplash.com/photo-1523206489209-a1c5d01263ae?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "scarves",
-      "brand": "Adorn",
-      "description": "High-quality scarves from Adorn. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "M",
-        "XL",
-        "Free Size"
-      ],
-      "colors": [
-        "Grey",
-        "Brown",
-        "Gold",
-        "Tan"
-      ],
-      "rating": 4.6,
-      "reviewCount": 118,
+      "rating": 4.2,
+      "reviewCount": 89,
       "inStock": true,
       "isFeatured": false,
       "isTrending": false,
       "isNewArrival": true
-    },
-    {
-      "id": 79,
-      "productName": "Elegant Bag 15",
-      "productPrice": 4627,
-      "originalPrice": 7479,
-      "productImageUrl": "https://images.unsplash.com/photo-1512060293226-3839ef444362?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "bags",
-      "brand": "Royal Leather Co.",
-      "description": "High-quality bags from Royal Leather Co.. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "L",
-        "M",
-        "Free Size"
-      ],
-      "colors": [
-        "Gold",
-        "Brown"
-      ],
-      "rating": 4.6,
-      "reviewCount": 204,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": false,
-      "isNewArrival": true
-    },
-    {
-      "id": 80,
-      "productName": "Classic Bag 16",
-      "productPrice": 5835,
-      "originalPrice": 8679,
-      "productImageUrl": "https://images.unsplash.com/photo-1524805512229-30b981c5d9bc?w=400&h=500&fit=crop",
-      "category": "accessories",
-      "subcategory": "bags",
-      "brand": "Urban Gear",
-      "description": "High-quality bags from Urban Gear. Designed for comfort and style. Features premium fabric and durable construction.",
-      "sizes": [
-        "S",
-        "Free Size",
-        "L"
-      ],
-      "colors": [
-        "Grey",
-        "Silver",
-        "Brown"
-      ],
-      "rating": 4.9,
-      "reviewCount": 68,
-      "inStock": true,
-      "isFeatured": true,
-      "isTrending": true,
-      "isNewArrival": false
     }
   ],
   "categories": [
